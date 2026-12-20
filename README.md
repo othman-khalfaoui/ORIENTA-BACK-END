@@ -2,6 +2,12 @@
 
 Orienta is a career-orientation platform that helps students discover study specialties that match their interests. Users complete a RIASEC interest assessment, and the backend scores their profile across the six RIASEC dimensions and ranks specialties with a personalized recommendation engine based on cosine similarity. Gamified learning paths (XP, levels and badges) then guide users as they explore their recommended specialties. This repository contains the REST API built with Spring Boot.
 
+## Screenshots
+
+![Orienta landing page](https://raw.githubusercontent.com/othman-khalfaoui/ORIENTA-FRONT-END/main/docs/screenshots/landing.png)
+
+More screenshots (dashboard, recommendations, specialties) are in the [frontend repository](https://github.com/othman-khalfaoui/ORIENTA-FRONT-END#screenshots).
+
 ## Tech stack
 
 - **Java 21**
